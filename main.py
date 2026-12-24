@@ -1,3 +1,5 @@
+# THIS FILE IS UNDER DEVELOPEMENT, PLEASE DON'T REFER IT, IT IS USED FOR THE WEB PAGE DEVELOPEMENT.
+
 import yfinance as yf
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import StreamingResponse
