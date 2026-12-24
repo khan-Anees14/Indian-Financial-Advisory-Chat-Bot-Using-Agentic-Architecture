@@ -15,7 +15,7 @@ from prompt import SYSTEM_PROMPT
 from langchain_groq import ChatGroq
 
 # ── LLM ───────────────────────────────────────────────────────────────────────
-GROQ_API = os.getenv("GROQ_API_KEY", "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")
+GROQ_API = os.getenv("GROQ_API_KEY", "I'M HIDING API FOR SECURITY REASON, USE YOUR OWN API")
 
 llm = ChatGroq(
     model="llama-3.1-8b-instant",
