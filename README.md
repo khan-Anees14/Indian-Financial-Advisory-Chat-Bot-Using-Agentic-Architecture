@@ -265,18 +265,6 @@ First run downloads the `ProsusAI/finbert` model (~500 MB) from HuggingFace and 
 
 ---
 
-## 🚀 Roadmap
-
-- [ ] Streamlit Cloud / Railway deployment
-- [ ] Multi-user auth (FastAPI + JWT)
-- [ ] FinBERT Twitter/X sentiment
-- [ ] Portfolio rebalancing suggestions (MPT / Sharpe Ratio)
-- [ ] Reinforcement learning portfolio strategy
-- [ ] WhatsApp / Telegram bot integration
-- [ ] Historical backtesting tool
-
----
-
 <div align="center">
 
 Built with ❤️ using LangGraph · Groq · Streamlit · yfinance
